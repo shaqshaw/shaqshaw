@@ -19,9 +19,8 @@ Some projects are polished, others are rough sketches, but all tell a story of w
 ---
 
 ## 🌱 Currently learning
-- System design, Infrastructure  
-- Building design systems  
-
+- MCP Clients
+- Context Engineering  
 
 ---
 
